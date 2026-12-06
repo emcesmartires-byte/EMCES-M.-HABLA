@@ -1,0 +1,103 @@
+
+/* General Design */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #dceeff;
+    color: #1e293b;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header with GIF Background */
+header {
+    background:
+        linear-gradient(rgba(20, 33, 61, 0.35), rgba(37, 99, 235, 0.35)),
+        url("technology.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* Navigation */
+nav {
+    background-color: #173B68;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #8EDBFF;
+}
+
+/* Main Content Box */
+main {
+    background-color: white;
+    width: 80%;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    flex: 1;
+}
+
+/* Headings */
+h2 {
+    color: #2563eb;
+}
+
+/* Button */
+.button {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background-color: #14213d;
+}
+
+/* Footer */
+footer {
+    background-color: #173B68;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: auto;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+/* Navigation Hover Transition */
+nav a {
+    transition: color 0.3s ease, transform 0.3s ease;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #8EDBFF;
+    transform: translateY(-3px);
+}
+

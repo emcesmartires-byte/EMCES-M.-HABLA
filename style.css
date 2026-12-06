@@ -1,0 +1,42 @@
+/*General Design*/
+body {
+    font-family: Arial,sans-serif;
+    margin: 0;
+    background-color: lightgrey;
+}
+header {
+    background-color: maroon;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+nav {
+    background-color: #333;
+    text-align: center;
+    padding: 10px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+main {
+    background-color: white;
+    margin: 30px auto;
+    padding: 25px;
+    width: 70%;
+    border-radius: 10px;
+}
+button {
+    background-color:  maroon;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
